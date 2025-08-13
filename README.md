@@ -6,13 +6,13 @@
 
 In this project, students will build an authenticated Django application with full CRUD on a PostgreSQL database.
 
+This is a special reduced-requirements version of this project.
+
 ## Prerequisites
 
 This project requires an understanding of full-stack authenticated applications built using Django and PostgreSQL.
 
 ## Content
-
-[Project Journey](./project-journey/README.md)
 
 [Project Requirements](./project-requirements/README.md)
 
@@ -20,9 +20,6 @@ This project requires an understanding of full-stack authenticated applications 
 
 [Project Deliverables](./project-deliverables/README.md)
 
-[Project Requirements PDF](./project-requirements/assets/project-requirements.pdf)
-
-[Project Requirements Google Sheets](https://docs.google.com/spreadsheets/d/1AmmzF3V9DVpeC641icvsYK73-kwrS0VSl5nakavLq4U/edit)
 
 ### Extras
 

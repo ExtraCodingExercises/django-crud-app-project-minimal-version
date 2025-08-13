@@ -25,11 +25,9 @@ This project requires an understanding of full-stack authenticated applications 
 
 The below content may be useful resources if you decide to customize this content.
 
-[Project Planning Deliverable](./project-planning-deliverable/README.md)
-
 [Project GitHub Repo Link Deliverable](./project-github-repo-link-deliverable/README.md)
 
-[Project Deployed App Link Deliverable](./project-deployed-app-link-deliverable/README.md)
+[Optional Project Deployed App Link Deliverable](./project-deployed-app-link-deliverable/README.md)
 
 ## Internal resources
 
